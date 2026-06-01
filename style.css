@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.intro {
+    animation: fadeIn 6s ease;
+}
+h1{
+    font-size: 100px;
+    margin-bottom: 20px;
+}
+p{
+    font-size: 30px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+button{
+    padding: 15px 30px;
+    margin-left: 190px;
+    border: none;
+    background-color: red;
+    color: white;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button hover{
+    background: rgb(75, 3, 3);
+    transform: scale(1.05);
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
